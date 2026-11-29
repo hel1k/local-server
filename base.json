@@ -1,0 +1,22 @@
+{
+  "version": "1.16",
+  "zipSize": 251352825,
+  "zipSha256": "5dd29e22f923046f70a7a58f4be064379058d4ac38fbc6c32ec07da3a2dac7e7",
+  "parts": [
+    {
+      "name": "base.zip.part01",
+      "size": 94371840,
+      "sha256": "0edff934e7c144fdb360783998765a8afcbd1ff5452a513209051a2c838115d1"
+    },
+    {
+      "name": "base.zip.part02",
+      "size": 94371840,
+      "sha256": "9c6d25b417db4bc40def082defe6718428d2ef5f01164ec361c9a5e2dce0ba0c"
+    },
+    {
+      "name": "base.zip.part03",
+      "size": 62609145,
+      "sha256": "acd02edb264a7041d00f8728ba2e288869c5f5382e2882915d8ade03e4fce289"
+    }
+  ]
+}
