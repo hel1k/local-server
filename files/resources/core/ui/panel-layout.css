@@ -1,0 +1,47 @@
+/* Content determines the default window height. Long lists use pages. */
+.studio-shell#menu, .studio-shell#clothboard { max-height: none; }
+.studio-main { flex: 1; }
+#menu-items, .wardrobe-grid { flex: none; max-height: none; overflow: visible; }
+.studio-footer { margin-top: auto; }
+.page-hidden { display: none !important; }
+.list-pagination { display: flex; align-items: center; justify-content: center; gap: 18px; flex: none; min-height: 34px; padding: 3px 15px; border-top: 1px solid #ffffff18; color: #c2bfb9; font: 15px Arial, sans-serif; }
+.list-pagination button { width: 31px; height: 27px; background: transparent; border: 1px solid #ffffff28; border-radius: 0; color: #eee9df; font: 17px Arial, sans-serif; cursor: pointer; }
+.list-pagination button:hover { background: #ffffff16; }
+.list-pagination button:disabled { opacity: .25; cursor: default; }
+.panel-grip { position: absolute; z-index: 3; top: 0; left: calc(50% - 25px); width: 50px; height: 10px; border: 0; border-radius: 0; background: transparent; cursor: move; touch-action: none; }
+.panel-grip::after { content: ''; position: absolute; top: 3px; left: 10px; width: 30px; height: 3px; background: #eee9df65; }
+.panel-grip:hover::after { background: #eee9df; }
+.studio-sidebar .studio-nav-item { padding-top: 19px; }
+.panel-resize { position: absolute; z-index: 3; right: 0; bottom: 0; width: 17px; height: 17px; border: 0; border-radius: 0; background: transparent; cursor: nwse-resize; touch-action: none; }
+.panel-resize::after { content: ''; position: absolute; width: 8px; height: 8px; right: 4px; bottom: 4px; border-right: 2px solid #eee9df80; border-bottom: 2px solid #eee9df80; }
+.panel-resize:hover::after { border-color: #eee9df; }
+body.panel-adjusting, body.panel-adjusting * { user-select: none !important; }
+.compact-rows .wardrobe-grid .strip { min-height: 39px; padding-top: 3px; padding-bottom: 3px; }
+.compact-rows .studio-heading, #clothboard.compact-rows #board-top { padding-top: 14px; padding-bottom: 14px; }
+.compact-rows .wardrobe-toolbar { padding-top: 6px; padding-bottom: 6px; }
+.compact-rows .studio-footer { min-height: 46px; padding-top: 6px; padding-bottom: 6px; }
+.narrow-panel .studio-nav { padding: 0 5px; }
+.narrow-panel .studio-nav-item { letter-spacing: -.2px; text-transform: none; }
+.narrow-panel .studio-nav::before, .narrow-panel .studio-nav::after { width: 20px; line-height: 20px; }
+.narrow-panel .studio-nav::before { margin-right: 3px; }
+.narrow-panel .studio-nav::after { margin-left: 3px; }
+.narrow-panel .mi:has(.mi-detail) { flex-direction: column; align-items: flex-start; gap: 3px; }
+#clothboard.narrow-panel { --step-width: 25px; --step-gap: 3px; }
+.narrow-panel .wardrobe-grid .strip .st-label { font-size: 16px; padding-right: 3px; overflow-wrap: anywhere; }
+.narrow-panel .st-part { display: none; }
+.narrow-panel .wardrobe-columns, .narrow-panel .wardrobe-grid .strip, .narrow-panel .wardrobe-toolbar { padding-left: 12px; padding-right: 12px; }
+#cmdpanel { max-height: none; overflow: visible; }
+#cmdlist { max-height: none; overflow: visible; }
+@media (max-width: 650px) {
+    .studio-shell#menu, .studio-shell#clothboard { max-height: none; }
+    .studio-shell#menu, .studio-shell#clothboard { z-index: 1; }
+}
+@media (max-width: 440px) {
+    .studio-nav { display: grid; grid-template-columns: auto repeat(3, 1fr) auto; }
+    .studio-nav::before, .studio-nav::after { grid-row: 1 / 3; }
+    .studio-nav::after { grid-column: 5; }
+    .studio-sidebar .studio-nav-item { padding: 9px 0 5px; }
+    #clothboard.narrow-panel { --step-width: 21px; --step-gap: 2px; }
+    .wardrobe-toolbar { flex-wrap: wrap; }
+    .wardrobe-tab { white-space: nowrap; }
+}
